@@ -1,0 +1,1 @@
+export default function MarkdownText({ children }) { return <div className="space-y-2">{String(children || "").split(/\n+/).filter(Boolean).map((line, index) => <p key={`${line}-${index}`}>{line.replace(/^[-*]\s+/, "• ")}</p>)}</div>; }
